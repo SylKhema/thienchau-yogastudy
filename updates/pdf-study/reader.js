@@ -22,8 +22,8 @@ function renderNav() {
   let count = 0;
   for (const item of catalog.lessons) {
     const clip = /Ngày\s*(\d+).*?Clip\s*([\d.]+)/i.exec(item.clip);
-    const day = clip ? 'Ngày ' + clip[1] : ['Lớp online', item.date].filter(Boolean).join(' · ');
-    const label = clip ? 'Clip ' + clip[2] : 'Buổi học trực tuyến';
+    const day = item.navGroup || (clip ? 'Ngày ' + clip[1] : ['Lớp online', item.date].filter(Boolean).join(' · '));
+    const label = item.navLabel || (clip ? 'Clip ' + clip[2] : 'Buổi học trực tuyến');
     const hits = query ? catalog.pages.filter(page =>
       page.week === item.week && page.page >= item.start && page.page <= item.end &&
       (fold(page.text).includes(query) || fold(page.text).replace(/\s/g, '').includes(query.replace(/\s/g, '')))
@@ -71,7 +71,7 @@ if (l.article) {
     link.href = sourceUrl(link.getAttribute('href').slice('/pdf-study/'.length));
   }
   $('sections').replaceChildren();
-  for (const heading of $('pages').querySelectorAll('h2,h3,h4')) {
+  for (const heading of $('pages').querySelectorAll(l.sectionDepth === 2 ? 'h2' : 'h2,h3,h4')) {
     const link = element('a', heading.textContent);
     link.href = '#' + l.id + ':' + heading.id;
     $('sections').append(link);

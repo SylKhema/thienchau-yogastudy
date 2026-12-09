@@ -70,3 +70,25 @@
   .illustrated-figures { float: none; width: min(100%, 17rem); margin: .15rem auto .65rem; }
   .lesson-gallery { float:none; width:min(100%,22rem); margin:.6rem auto; }
 }
+.exam-kicker{font-size:.8rem;letter-spacing:.12em;color:var(--orange);font-weight:700}
+.exam-pose-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:1.2rem 0 1.6rem}
+.exam-pose-nav a{display:block;padding:.65rem .8rem;border:1px solid #cad8c6;background:#edf3e9;border-radius:.5rem;font-size:.95rem;line-height:1.4;text-decoration:none;color:var(--green)}
+.exam-pose-nav a:hover{background:#dce9d5;border-color:var(--green)}
+.exam-sequence{padding:1rem;background:#e6eee2;border-left:4px solid var(--green);font-weight:650;color:var(--green);line-height:1.7}
+.exam-important{background:#f5ebdf;border-left:4px solid var(--orange);padding:.8rem 1rem}
+.exam-pose{display:flow-root;margin-top:2rem;padding-top:.5rem}
+.text-version #pages .exam-pose>h2{font-size:1.9rem;color:var(--green);padding-top:1.15rem;border-top:2px solid #b8c9b0}
+.text-version #pages .exam-pose>h3{font-family:system-ui,sans-serif;font-size:1.05rem;font-weight:700;color:var(--green);margin-top:1.15rem}
+.pose-name{color:#577b78;font-style:italic;font-size:.95rem}
+.spoken-cue{border-left:3px solid #87a8a0;background:#edf3f1;margin:.65rem 0;padding:.6rem 1rem}
+.text-version #pages .spoken-cue p{margin:0}
+.text-version #pages .exam-document .cue-table{display:table;table-layout:fixed;width:100%}
+.exam-document .cue-table th{width:auto;min-width:6.5rem;text-align:left;color:var(--green)}
+.exam-document .cue-table th:first-child{width:22%}
+.exam-document table th{background:#edf1e8}
+.exam-document .illustrated-figures{width:min(29%,17rem)}
+.exam-document .illustrated-figures img{max-height:13rem}
+.exam-document li{margin-bottom:.25rem}
+@media(max-width:950px){.exam-document .illustrated-figures{width:min(100%,18rem)}}
+@media(max-width:650px){.exam-pose-nav{grid-template-columns:1fr}.text-version #pages .exam-pose>h2{font-size:1.6rem}.exam-document .cue-table th{min-width:5.2rem}.exam-document .cue-table{font-size:.9rem}}
+@media print{header,aside.layout-nav,body>.layout>aside,footer,.toolbar,.section-index,.prevnext,.exam-pose-nav,#status{display:none!important}.layout{display:block}main{padding:0}body{background:#fff;color:#222;font-size:11pt}.exam-pose{break-before:page}.exam-pose h2,.exam-pose h3{break-after:avoid}.exam-document table{display:table!important;overflow:visible!important}.exam-document tr{break-inside:avoid}.exam-document .illustrated-figures{float:right;width:24%}a{color:inherit;text-decoration:none}}
