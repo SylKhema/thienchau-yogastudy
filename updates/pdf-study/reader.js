@@ -78,7 +78,7 @@ if (l.article) {
   }
   updateNeighbors(l);
   renderNav();
-  if (target && /^muc-\d+$/.test(target)) document.getElementById(target)?.scrollIntoView();
+  if (target && /^muc-\d+$/.test(target)) { const anchor = document.getElementById(target); let parent = anchor?.parentElement; while (parent) { if (parent.tagName === 'DETAILS') parent.open = true; parent = parent.parentElement; } anchor?.scrollIntoView(); }
   else window.scrollTo(0,0);
   if (matchMedia('(max-width:650px)').matches) $('navigation').open=false;
   return;

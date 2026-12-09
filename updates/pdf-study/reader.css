@@ -92,3 +92,23 @@
 @media(max-width:950px){.exam-document .illustrated-figures{width:min(100%,18rem)}}
 @media(max-width:650px){.exam-pose-nav{grid-template-columns:1fr}.text-version #pages .exam-pose>h2{font-size:1.6rem}.exam-document .cue-table th{min-width:5.2rem}.exam-document .cue-table{font-size:.9rem}}
 @media print{header,aside.layout-nav,body>.layout>aside,footer,.toolbar,.section-index,.prevnext,.exam-pose-nav,#status{display:none!important}.layout{display:block}main{padding:0}body{background:#fff;color:#222;font-size:11pt}.exam-pose{break-before:page}.exam-pose h2,.exam-pose h3{break-after:avoid}.exam-document table{display:table!important;overflow:visible!important}.exam-document tr{break-inside:avoid}.exam-document .illustrated-figures{float:right;width:24%}a{color:inherit;text-decoration:none}}
+
+.concise-exam .call-lines{list-style:none;margin:.35rem 0 .85rem!important;padding:.5rem .9rem;border-left:3px solid #82a59a;background:#eff4ef;font-size:1.04rem;line-height:1.5}
+.concise-exam .call-lines li{margin:0!important;padding:.14rem 0}
+.concise-exam .call-lines strong{color:#216658}
+.concise-exam .cue-stages{clear:both;margin:.5rem 0 1rem;border:1px solid #ccd9c9;border-radius:6px;overflow:hidden}
+.concise-exam .cue-stage{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.7rem;padding:.7rem .85rem;border-bottom:1px solid #dce4d8;background:#fffdf8}
+.concise-exam .cue-stage:last-child{border-bottom:0}
+.concise-exam .cue-stage>h4{margin:.25rem 0!important;font-size:.92rem;color:#365c45}
+.concise-exam .cue-stage>.call-lines{margin:0!important;padding:0;border:0;background:transparent}
+.concise-exam .cue-block-title{font:600 1rem/1.4 system-ui,sans-serif;color:#40685d;margin-top:1.1rem!important}
+.concise-exam .teacher-notes,.concise-exam .round-two{clear:both;padding:.65rem .8rem;margin:.8rem 0;border:1px solid #d5dcd0;border-radius:5px;background:#f2f2e9}
+.concise-exam :is(.teacher-notes,.round-two)>summary{font-size:.9rem;margin:0;color:#526646}
+.concise-exam .teacher-notes[open]>summary,.concise-exam .round-two[open]>summary{margin-bottom:.8rem}
+.concise-exam .teacher-notes{font-size:.92rem;line-height:1.5}
+.concise-exam .teacher-notes h4{color:var(--green);font-size:.95rem}
+.concise-exam .teacher-aside{font-size:.86rem;color:#696554;margin:.65rem 0 0!important}
+.text-version #pages .concise-exam .correction-table{display:table;width:100%;table-layout:fixed}
+.concise-exam .correction-table th:first-child{width:38%;text-align:left}
+@media(max-width:650px){.concise-exam .cue-stage{grid-template-columns:1fr;gap:.2rem;padding:.7rem}.concise-exam .cue-stage>h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}.concise-exam .call-lines{font-size:1rem}}
+@media print{.concise-exam .teacher-notes,.concise-exam .round-two{display:none}.concise-exam .cue-stage{break-inside:avoid;background:white}.concise-exam .call-lines{background:transparent}}

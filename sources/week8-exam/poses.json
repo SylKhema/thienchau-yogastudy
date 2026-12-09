@@ -1,277 +1,766 @@
 [
   {
     "name": "Đầu đứng (Đẩy Cá Heo)",
-    "sanskrit": "Salamba Sirsasana · Bài chuẩn bị: Cá Heo động",
-    "images": [
+    "intro": "Chúng ta tập Đẩy Cá Heo, chuẩn bị cho Đầu đứng — Sirsasana.",
+    "benefit": "Bài tập làm mạnh vai, cánh tay và cơ bụng; rèn thăng bằng và tập trung.",
+    "safety": [
+      "Bài tập có thể gây áp lực lên vai và cổ.",
+      "Ai đau cổ, vai hoặc có tăng nhãn áp, không thực hiện.",
+      "Chưa đủ sức, chỉ tập quỳ chống cẳng tay."
+    ],
+    "blocks": [
+      {
+        "title": "A. Đẩy Cá Heo · Bài chuẩn bị",
+        "prepare": [
+          "Quỳ trên thảm.",
+          "Đặt hai khuỷu tay rộng bằng vai.",
+          "Đan tay, nhấn cẳng tay xuống thảm.",
+          "Chống ngón chân, nâng hông lên.",
+          "Giữ đầu rời sàn."
+        ],
+        "enter": [
+          "Hít vào, nhón gót, đưa vai về trước.",
+          "Thở ra, đẩy cẳng tay xuống.",
+          "Đưa vai và hông trở lại."
+        ],
+        "hold": [
+          "Giữ khuỷu tay cố định.",
+          "Đẩy vai xa sàn.",
+          "Giữ bụng, thở đều."
+        ],
+        "exit": [
+          "Thở ra, co gối.",
+          "Hạ gối xuống thảm.",
+          "Đưa mông về gót, nghỉ."
+        ]
+      },
+      {
+        "title": "B. Đầu đứng · Khi đã được giáo viên kiểm tra",
+        "prepare": [
+          "Quỳ, đặt khuỷu tay rộng bằng vai.",
+          "Đan các ngón tay.",
+          "Đặt đỉnh đầu xuống thảm.",
+          "Hai bàn tay ôm sau đầu.",
+          "Nhấn cẳng tay, nâng vai."
+        ],
+        "enter": [
+          "Chống ngón chân, nâng hông.",
+          "Bước chân chậm về gần thân.",
+          "Thu từng gối về ngực.",
+          "Giữ thăng bằng, không bật chân.",
+          "Từ từ duỗi hai chân lên."
+        ],
+        "hold": [
+          "Nhấn cẳng tay, nâng thân lên.",
+          "Giữ bụng, khép chân.",
+          "Cổ dài, đầu đứng yên.",
+          "Thở đều, giữ vừa sức."
+        ],
+        "exit": [
+          "Co hai gối về ngực.",
+          "Hạ từng bàn chân xuống.",
+          "Hạ gối, giữ tay làm điểm tựa.",
+          "Đưa mông về gót, nghỉ."
+        ]
+      }
+    ],
+    "repeat": [
+      "Nhấn cẳng tay, nâng vai.",
+      "Hít vào, đưa người tới.",
+      "Thở ra, đẩy người về.",
+      "Hạ gối, nghỉ giữa các lượt."
+    ],
+    "counter": [
+      "Đưa mông về gót.",
+      "Thả lỏng vai, thở đều.",
+      "Từ từ nâng thân lên."
+    ],
+    "fixes": [
       [
-        148,
-        5,
-        "Cá Heo – vị trí chuẩn bị"
+        "Khuỷu tay trượt rộng",
+        "Hạ gối. Đặt lại khuỷu rộng bằng vai."
       ],
       [
-        148,
-        3,
-        "Đầu đứng có điểm tựa trên cẳng tay"
+        "Vai sụp, cổ chịu tải",
+        "Xuống thế. Nhấn cẳng tay, nâng vai."
+      ],
+      [
+        "Đá chân để lên thế",
+        "Hạ chân. Tập thu từng gối trước."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Đẩy Cá Heo để chuẩn bị cho Đầu đứng. Mục tiêu là xây dựng nền tay, vai và khả năng kiểm soát trọng tâm; chỉ chuyển sang Đầu đứng khi đã được giáo viên đánh giá đủ khả năng.",
-    "demo": "Làm mẫu từ quỳ, đặt cẳng tay, nâng hông, chuyển người tới–lui và hạ gối. Sau đó, nếu đủ điều kiện, làm mẫu riêng cách đặt đầu, thu gối, nâng chân và hạ chân có kiểm soát trong Đầu đứng. Cho học viên quan sát từ bên cạnh, chưa thực hiện theo khi đang xem mẫu.",
-    "benefits": [
-      "Đẩy Cá Heo rèn sức mạnh cơ vai, cánh tay và cơ bụng khi chuyển trọng tâm.",
-      "Đầu đứng rèn khả năng phối hợp, tập trung và thăng bằng trong tư thế đảo ngược."
+    "focus": [
+      "Nền cẳng tay ổn định; vai chủ động nâng thân.",
+      "Hông được kiểm soát trước khi chân rời sàn.",
+      "Cổ nối dài với thân, đầu không xoay khi chịu tải."
     ],
-    "risk": "Sụp vai, xòe khuỷu tay, nín thở, bật chân và ngã có thể gây quá tải vai, đầu hoặc cổ. Đẩy Cá Heo cũng là tư thế đầu thấp, cần sàng lọc như các tư thế đảo ngược.",
-    "contra": "Không thực hiện khi đang đau hoặc chấn thương cổ, vai, cánh tay; có tăng nhãn áp hoặc mới phẫu thuật mắt. Người có huyết áp cao chưa kiểm soát, bệnh tim mạch, loãng xương hoặc vấn đề thăng bằng cần được đánh giá trước. Người mới và người mang thai chưa có nền tảng không thử Đầu đứng trong buổi này.",
-    "modify": "Chọn quỳ chống cẳng tay và tập nhấn sàn; hoặc chỉ Đẩy Cá Heo với gối hơi co. Đầu đứng cần giáo viên có chuyên môn hỗ trợ trực tiếp; tường không thay thế khả năng chịu lực và kiểm soát. Không dùng động tác đá chân lên tường.",
-    "prepare": "Quỳ trên thảm. Đặt hai khuỷu tay rộng bằng vai, cẳng tay xuống sàn, đan các ngón tay. Nhấn cẳng tay, giữ vai nâng khỏi tai; đầu chưa chạm sàn. Chống ngón chân và nâng hông, có thể co gối.",
-    "enter": "Đẩy Cá Heo: hít vào, nhón gót và đưa vai về phía trước trong tầm kiểm soát; thở ra, nhấn cẳng tay, đẩy vai và hông trở lại. Đầu không chạm sàn. Nếu được phép chuyển sang Đầu đứng: hạ gối, giáo viên kiểm tra điểm đặt đỉnh đầu và nền cẳng tay; lòng bàn tay ôm sau đầu. Nâng hông, đi chân lại gần từng bước, thu từng gối khi trọng tâm đã ổn định, rồi mới duỗi chân. Không bật nhảy và không dồn tải vào cổ.",
-    "hold": "Ở Cá Heo, duy trì lực nhấn cẳng tay và hơi thở đều. Ở Đầu đứng, giữ vai chủ động, cơ bụng hoạt động, cổ không bị ép, không xoay đầu. Giữ ngắn theo khả năng và yêu cầu của giáo viên; hạ xuống ngay khi vai sụp, cổ khó chịu hoặc mất kiểm soát.",
-    "exit": "Cá Heo: thở ra, co gối và hạ gối xuống thảm. Đầu đứng: co gối, hạ từng bàn chân xuống nhẹ nhàng, hạ gối rồi đưa mông về gót. Duy trì điểm tựa tay cho đến khi chân đã xuống vững; không ngẩng hoặc xoay đầu khi còn chịu tải.",
-    "round2": "Nền cẳng tay vững → vai không sụp → chuyển trọng tâm chậm → hơi thở đều → hạ gối nhẹ. Dùng Đẩy Cá Heo làm nội dung lặp 2–3 lượt nếu chưa đủ điều kiện Đầu đứng; mỗi lượt có nghỉ. Chỉ lặp bản Đầu đứng khi giáo viên xác nhận còn kiểm soát tốt, không cố đủ số lượt khi đã mỏi.",
-    "observe": "Quan sát khuỷu tay có trượt rộng, vai có sụp và học viên có nín thở không. Nếu xuất hiện, hạ gối và trở lại biến thể quỳ; không sửa bằng cách đẩy hoặc kéo chân học viên lên.",
-    "counter": "Nghỉ ở Em bé với cổ thoải mái hoặc quỳ nghỉ nếu gập sâu gây khó chịu. Đợi hơi thở và cảm giác thăng bằng ổn định rồi mới nâng thân từ từ; không ngả cổ mạnh để ‘trả thế’."
+    "note": "Ở Cá Heo động, nhịp hít vào đưa người tới và thở ra đẩy về được giữ theo bài online Tuần 8. Lượt lặp có thể chỉ dùng Cá Heo; Đầu đứng chỉ thực hiện khi giáo viên xác nhận đủ điều kiện. Không yêu cầu lặp đủ số lượt khi nền vai đã mỏi.",
+    "teacherDetail": {
+      "sanskrit": "Salamba Sirsasana · Bài chuẩn bị: Cá Heo động",
+      "demo": "Làm mẫu từ quỳ, đặt cẳng tay, nâng hông, chuyển người tới–lui và hạ gối. Sau đó, nếu đủ điều kiện, làm mẫu riêng cách đặt đầu, thu gối, nâng chân và hạ chân có kiểm soát trong Đầu đứng. Cho học viên quan sát từ bên cạnh, chưa thực hiện theo khi đang xem mẫu.",
+      "risk": "Sụp vai, xòe khuỷu tay, nín thở, bật chân và ngã có thể gây quá tải vai, đầu hoặc cổ. Đẩy Cá Heo cũng là tư thế đầu thấp, cần sàng lọc như các tư thế đảo ngược.",
+      "contra": "Không thực hiện khi đang đau hoặc chấn thương cổ, vai, cánh tay; có tăng nhãn áp hoặc mới phẫu thuật mắt. Người có huyết áp cao chưa kiểm soát, bệnh tim mạch, loãng xương hoặc vấn đề thăng bằng cần được đánh giá trước. Người mới và người mang thai chưa có nền tảng không thử Đầu đứng trong buổi này.",
+      "modify": "Chọn quỳ chống cẳng tay và tập nhấn sàn; hoặc chỉ Đẩy Cá Heo với gối hơi co. Đầu đứng cần giáo viên có chuyên môn hỗ trợ trực tiếp; tường không thay thế khả năng chịu lực và kiểm soát. Không dùng động tác đá chân lên tường."
+    }
   },
   {
     "name": "Con quạ",
-    "sanskrit": "Kakasana · Crow Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Con quạ — Kakasana.",
+    "benefit": "Tư thế làm mạnh cơ cẳng tay, cánh tay, vai và bụng; rèn thăng bằng trên tay.",
+    "safety": [
+      "Tư thế gây tải lên cổ tay và vai.",
+      "Ai đang đau hoặc chấn thương tay, vai, không thực hiện.",
+      "Chưa vững, giữ một chân chạm sàn."
+    ],
+    "prepare": [
+      "Ngồi xổm, mở hai gối.",
+      "Đặt hai tay rộng bằng vai.",
+      "Hai ngón trỏ hướng trước, xòe các ngón.",
+      "Nhấn gốc ngón và đầu ngón xuống.",
+      "Co khuỷu tay về sau.",
+      "Đặt gối lên phần cánh tay trên."
+    ],
+    "enter": [
+      "Hít vào, nâng hông.",
+      "Thở ra, giữ bụng, đẩy sàn.",
+      "Chuyển trọng tâm chậm về trước.",
+      "Mắt nhìn một điểm trước tay.",
+      "Nhấc từng bàn chân khi chân đã nhẹ."
+    ],
+    "hold": [
+      "Tiếp tục đẩy sàn.",
+      "Giữ khuỷu tay không xòe.",
+      "Thu gót về mông.",
+      "Nhìn cố định, thở đều."
+    ],
+    "exit": [
+      "Đưa trọng tâm nhẹ về sau.",
+      "Hạ từng bàn chân xuống.",
+      "Trở về ngồi xổm, nghỉ tay."
+    ],
+    "repeat": [
+      "Xòe ngón, đẩy sàn.",
+      "Nâng hông, nhìn trước tay.",
+      "Chuyển trọng tâm, nhấc từng chân.",
+      "Hạ chân nhẹ, nghỉ."
+    ],
+    "counter": [
+      "Quỳ hoặc ngồi nghỉ.",
+      "Thả lỏng bàn tay.",
+      "Xoay cổ tay nhẹ."
+    ],
+    "fixes": [
       [
-        161,
-        2,
-        "Con quạ – biến thể co khuỷu tay"
+        "Chân không nhấc được",
+        "Nâng hông. Chuyển trọng tâm thêm một chút."
+      ],
+      [
+        "Đầu chúi xuống",
+        "Cổ dài. Nhìn một điểm trước tay."
+      ],
+      [
+        "Khuỷu xòe, vai sụp",
+        "Hạ chân. Hướng khuỷu về sau, đẩy sàn."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Con quạ với khuỷu tay co, học cách chuyển trọng lượng từ bàn chân sang hai bàn tay và giữ sự tập trung.",
-    "demo": "Làm mẫu ngồi xổm, đặt tay, đưa gối tựa lên cánh tay, chuyển trọng tâm, nhấc từng chân và hạ xuống. Làm rõ cả biến thể vẫn để ngón chân chạm thảm. Người mới không cần nhấc cả hai chân.",
-    "benefits": [
-      "Rèn sức mạnh cơ cẳng tay, cánh tay, cơ vai và cơ bụng.",
-      "Phát triển khả năng kiểm soát trọng tâm, phối hợp tay–thân và tập trung ánh nhìn."
+    "focus": [
+      "Nền bàn tay: gốc ngón và đầu ngón cùng hoạt động.",
+      "Gối tựa cánh tay trên, khuỷu hướng sau.",
+      "Nâng hông và chuyển trọng tâm; không nhảy để nhấc chân."
     ],
-    "risk": "Dồn lực vào gót bàn tay, khuỷu xòe, vai sụp hoặc lao đầu về trước có thể gây đau cổ tay và ngã. Gối tì cánh tay có thể gây khó chịu hoặc bầm.",
-    "contra": "Không thực hành khi đang chấn thương hoặc đau cổ tay, khuỷu, vai. Người có tăng nhãn áp, huyết áp chưa kiểm soát, chóng mặt hoặc vấn đề thăng bằng cần được đánh giá trước. Không chọn bài thăng bằng có nguy cơ ngã cho người mang thai mới làm quen.",
-    "modify": "Giữ cả hai chân hoặc một chân trên sàn; chuyển trọng tâm một đoạn ngắn. Có thể kê chân trên gạch vững và đặt đệm mềm phía trước. Đệm không phải điểm tựa để chúi đầu xuống.",
-    "prepare": "Ngồi xổm, tách gối vừa phải. Đặt hai bàn tay rộng bằng vai, xòe ngón, nhấn gốc ngón tay và các đầu ngón. Co khuỷu tay về sau, đưa gối tựa lên phần cánh tay trên trong vị trí không gây đau.",
-    "enter": "Hít vào để ổn định thân. Thở ra, kích hoạt cơ bụng, nâng hông, đẩy sàn để vùng lưng trên rộng. Từ từ đưa trọng tâm về trước, mắt nhìn một điểm trên thảm phía trước tay. Khi chân nhẹ, thử nhấc một bàn chân, rồi chân còn lại nếu vẫn kiểm soát được; không nhảy lên.",
-    "hold": "Tiếp tục đẩy sàn, giữ khuỷu không trượt rộng và bụng hoạt động. Thở đều, giữ ánh nhìn cố định. Có thể chỉ giữ một hơi thở hoặc vài giây ở lượt đầu; không nín thở để kéo dài thời gian.",
-    "exit": "Từ từ đưa trọng tâm về sau, hạ từng ngón chân xuống. Trở lại ngồi xổm hoặc quỳ, giảm tải bàn tay rồi mới xoay cổ tay nhẹ.",
-    "round2": "Xòe ngón → đẩy sàn → nâng hông → nhìn trước tay → nhấc chân khi đã nhẹ → hạ từng chân. Lặp 2–3 lượt có nghỉ; giữ biến thể một chân chạm đất nếu cổ tay hoặc vai chưa đủ sức.",
-    "observe": "Nếu chân không nhấc được, kiểm tra trọng tâm và độ nâng hông trước khi yêu cầu dùng thêm sức. Nếu học viên lao đầu xuống, cho hạ chân, giảm biên độ và đặt lại điểm nhìn.",
-    "counter": "Quỳ hoặc ngồi nghỉ, thả lỏng bàn tay, xoay cổ tay nhẹ trong biên độ dễ chịu. Có thể về Em bé với tay đặt thoải mái, không tiếp tục chống tay nếu cổ tay đang đau."
+    "note": "Giữ biến thể khuỷu co theo Kakasana trong giáo trình. Có thể bắt đầu từ đứng gập hoặc ngồi xổm tùy khả năng hông. Mỗi lượt đầu chỉ cần nhấc một chân có kiểm soát; đệm phía trước hỗ trợ khi mất thăng bằng, không dùng đầu làm điểm chống.",
+    "teacherDetail": {
+      "sanskrit": "Kakasana · Crow Pose",
+      "demo": "Làm mẫu ngồi xổm, đặt tay, đưa gối tựa lên cánh tay, chuyển trọng tâm, nhấc từng chân và hạ xuống. Làm rõ cả biến thể vẫn để ngón chân chạm thảm. Người mới không cần nhấc cả hai chân.",
+      "risk": "Dồn lực vào gót bàn tay, khuỷu xòe, vai sụp hoặc lao đầu về trước có thể gây đau cổ tay và ngã. Gối tì cánh tay có thể gây khó chịu hoặc bầm.",
+      "contra": "Không thực hành khi đang chấn thương hoặc đau cổ tay, khuỷu, vai. Người có tăng nhãn áp, huyết áp chưa kiểm soát, chóng mặt hoặc vấn đề thăng bằng cần được đánh giá trước. Không chọn bài thăng bằng có nguy cơ ngã cho người mang thai mới làm quen.",
+      "modify": "Giữ cả hai chân hoặc một chân trên sàn; chuyển trọng tâm một đoạn ngắn. Có thể kê chân trên gạch vững và đặt đệm mềm phía trước. Đệm không phải điểm tựa để chúi đầu xuống."
+    }
   },
   {
     "name": "Rắn hổ mang",
-    "sanskrit": "Bhujangasana · Cobra Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Rắn hổ mang — Bhujangasana.",
+    "benefit": "Tư thế làm mạnh cơ lưng, mở vai và lồng ngực; tăng sự linh hoạt của cột sống.",
+    "safety": [
+      "Nâng quá cao có thể ép thắt lưng và cổ.",
+      "Ai đang đau lưng, cổ hoặc mới mổ bụng, xin báo tôi.",
+      "Hãy nâng thấp và giảm lực chống tay."
+    ],
+    "prepare": [
+      "Nằm sấp, trán chạm thảm.",
+      "Duỗi hai chân, mu bàn chân áp thảm.",
+      "Đặt tay dưới vai.",
+      "Khép khuỷu sát thân, hướng về sau.",
+      "Kéo dài chân và thân."
+    ],
+    "enter": [
+      "Hít vào, vươn ngực về trước.",
+      "Nâng ngực bằng sức cơ lưng.",
+      "Giữ rốn chạm thảm.",
+      "Tay chỉ hỗ trợ nhẹ."
+    ],
+    "hold": [
+      "Mở ngực, hạ vai xa tai.",
+      "Giữ khuỷu hơi co.",
+      "Cổ dài, mắt nhìn chếch xuống.",
+      "Thở đều trong ba nhịp."
+    ],
+    "exit": [
+      "Thở ra, hạ ngực chậm.",
+      "Hạ vai, hạ trán xuống.",
+      "Chồng hai tay, đặt má lên tay.",
+      "Thả lỏng lưng."
+    ],
+    "repeat": [
+      "Hít vào, vươn ngực và nâng lên.",
+      "Rốn chạm thảm, vai xa tai.",
+      "Thở đều, giữ vừa sức.",
+      "Thở ra, hạ xuống."
+    ],
+    "counter": [
+      "Nằm sấp nghỉ một vài hơi thở.",
+      "Chống tay, về tư thế bốn điểm.",
+      "Đưa mông về gót nếu thoải mái."
+    ],
+    "fixes": [
       [
-        150,
-        3,
-        "Rắn hổ mang"
+        "Chống tay đẩy người quá cao",
+        "Co khuỷu. Hạ thấp, giữ rốn chạm thảm."
+      ],
+      [
+        "Vai sát tai",
+        "Hạ vai, mở vùng xương đòn."
+      ],
+      [
+        "Ngửa cằm, gãy cổ",
+        "Kéo dài cổ. Nhìn chếch xuống."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Rắn hổ mang thấp để nâng và mở ngực, dùng sức cơ lưng và giữ vùng thắt lưng dễ chịu.",
-    "demo": "Làm mẫu nằm sấp, đặt tay, kéo dài thân, nâng ngực thấp rồi hạ xuống. Chỉ rõ khuỷu vẫn co, vai không nhún lên tai và xương chậu, chân còn trên thảm.",
-    "benefits": [
-      "Rèn cơ duỗi lưng khi nâng ngực có kiểm soát.",
-      "Tạo chuyển động duỗi cột sống, mở vùng ngực và kéo giãn nhẹ phía trước thân; không cần nâng cao mới có tác dụng."
+    "focus": [
+      "Theo giáo trình: tay dưới vai, khuỷu sát thân, lực nhẹ lên tay.",
+      "Ưu tiên nâng và duỗi vùng lưng ngực; rốn vẫn chạm thảm.",
+      "Chân và xương chậu còn nền vững, cổ nối dài."
     ],
-    "risk": "Chống tay đẩy quá cao, nhún vai hoặc ngửa đầu mạnh dễ dồn ép thắt lưng, cổ và cổ tay.",
-    "contra": "Không thực hiện khi nằm sấp hoặc duỗi lưng làm xuất hiện đau tăng, đau lan hay tê; đang chấn thương lưng, cổ hoặc mới phẫu thuật bụng. Người mang thai tránh bản nằm sấp ép bụng. Các bệnh lý cột sống cần được hướng dẫn riêng theo tình trạng.",
-    "modify": "Chỉ nâng ngực rất thấp, giảm lực chống tay. Có thể chọn Nhân sư với khuỷu đặt hơi xa phía trước nếu thấy dễ chịu hơn; đây là lựa chọn theo cảm giác, không bắt buộc ai cũng hợp.",
-    "prepare": "Nằm sấp, hai chân duỗi dài, mu bàn chân xuống thảm, chân mở vừa rộng hông. Đặt lòng bàn tay bên ngực, khuỷu hướng về sau. Trán chạm thảm, vai rời tai, kéo dài hai chân ra sau.",
-    "enter": "Hít vào, vươn xương ức về trước rồi nâng ngực thấp bằng cơ lưng, bàn tay chỉ hỗ trợ. Giữ khuỷu hơi co, xương chậu và chân trên thảm; không cố đẩy tay thẳng.",
-    "hold": "Thở đều 2–3 nhịp nếu thoải mái. Mở vùng xương đòn, giữ vai xa tai, mắt nhìn chếch về trước xuống thảm. Cảm nhận lưng làm việc mà không có điểm đau chói ở thắt lưng; giảm độ cao nếu khó thở hoặc bị ép lưng.",
-    "exit": "Thở ra, hạ ngực từ từ, sau đó đặt trán hoặc một bên má xuống tay. Thả lỏng lưng và chân.",
-    "round2": "Chân vươn dài → hít vào, ngực tiến trước và nâng thấp → vai rời tai, thở đều → thở ra, hạ xuống. Lặp 2–3 lượt, giữ độ cao còn kiểm soát; không dùng lượt sau để ép cao hơn.",
-    "observe": "Nếu vai nhún hoặc khuỷu xòe, giảm độ cao và chỉnh lại tay. Nếu học viên chủ yếu dùng tay đẩy lên, nhắc nâng thấp và cảm nhận cơ lưng thay vì cố thẳng khuỷu.",
-    "counter": "Nằm sấp nghỉ vài hơi thở, sau đó về tư thế bốn điểm trung lập. Nếu dễ chịu, đưa mông về gót trong Em bé nhẹ; không ép gập lưng sâu ngay sau ngả lưng."
+    "note": "Bản chuẩn trong giáo trình giữ rốn chạm sàn, không chuyển thành Chó ngửa. Giữ ba nhịp thở là gợi ý để luyện hô; giảm thời gian nếu cần. Khi đau cổ tay, cân nhắc Nhân sư phù hợp thay vì cố chống tay.",
+    "teacherDetail": {
+      "sanskrit": "Bhujangasana · Cobra Pose",
+      "demo": "Làm mẫu nằm sấp, đặt tay, kéo dài thân, nâng ngực thấp rồi hạ xuống. Chỉ rõ khuỷu vẫn co, vai không nhún lên tai và xương chậu, chân còn trên thảm.",
+      "risk": "Chống tay đẩy quá cao, nhún vai hoặc ngửa đầu mạnh dễ dồn ép thắt lưng, cổ và cổ tay.",
+      "contra": "Không thực hiện khi nằm sấp hoặc duỗi lưng làm xuất hiện đau tăng, đau lan hay tê; đang chấn thương lưng, cổ hoặc mới phẫu thuật bụng. Người mang thai tránh bản nằm sấp ép bụng. Các bệnh lý cột sống cần được hướng dẫn riêng theo tình trạng.",
+      "modify": "Chỉ nâng ngực rất thấp, giảm lực chống tay. Có thể chọn Nhân sư với khuỷu đặt hơi xa phía trước nếu thấy dễ chịu hơn; đây là lựa chọn theo cảm giác, không bắt buộc ai cũng hợp."
+    }
   },
   {
     "name": "Cào cào",
-    "sanskrit": "Salabhasana · Locust Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Cào cào — Salabhasana, tay dọc thân.",
+    "benefit": "Tư thế làm mạnh cơ lưng, cơ mông và đùi sau; rèn khả năng nâng đỡ thân người.",
+    "safety": [
+      "Nâng quá cao có thể ép thắt lưng.",
+      "Ai đang chấn thương lưng, cổ hoặc mới mổ bụng, không thực hiện.",
+      "Có thể chỉ nâng ngực hoặc từng chân."
+    ],
+    "prepare": [
+      "Nằm sấp, trán xuống thảm.",
+      "Hai chân duỗi, mở rộng bằng hông.",
+      "Đặt hai tay dọc thân.",
+      "Kéo dài chân về sau.",
+      "Giữ vùng chậu ổn định."
+    ],
+    "enter": [
+      "Hít vào, vươn ngực về trước.",
+      "Nâng ngực, hai tay vươn về gót.",
+      "Nâng hai chân thấp, vừa sức."
+    ],
+    "hold": [
+      "Giữ chân vươn dài ra sau.",
+      "Cổ dài, mắt nhìn xuống.",
+      "Thở đều trong ba nhịp.",
+      "Hạ bớt nếu thắt lưng bị ép."
+    ],
+    "exit": [
+      "Thở ra, hạ ngực và chân.",
+      "Đặt má lên hai tay.",
+      "Thả lỏng toàn thân."
+    ],
+    "repeat": [
+      "Hít vào, vươn dài và nâng thấp.",
+      "Giữ cổ dài, thở đều.",
+      "Thở ra, hạ xuống và nghỉ."
+    ],
+    "counter": [
+      "Nằm sấp nghỉ, thở tự nhiên.",
+      "Trở về tư thế bốn điểm.",
+      "Đưa mông về gót nếu dễ chịu."
+    ],
+    "fixes": [
       [
-        150,
-        2,
-        "Cào cào – tay dọc thân"
+        "Chân tách quá rộng",
+        "Đưa chân về rộng bằng hông."
+      ],
+      [
+        "Cằm hất lên",
+        "Nhìn xuống. Kéo dài sau gáy."
+      ],
+      [
+        "Lưng dưới bị ép",
+        "Hạ thấp chân. Chỉ nâng một chân."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Cào cào để làm mạnh chuỗi cơ phía sau, ưu tiên kéo dài cơ thể thay vì cố nâng chân thật cao.",
-    "demo": "Làm mẫu nằm sấp, tay dọc thân, nâng ngực và chân thấp rồi hạ xuống. Làm thêm biến thể nâng từng chân hoặc chỉ nâng ngực để học viên lựa chọn.",
-    "benefits": [
-      "Rèn cơ lưng, cơ mông và cơ đùi sau.",
-      "Tập phối hợp thân–chân, nâng đỡ vùng lưng và mở phía trước vai khi tay vươn về sau."
+    "focus": [
+      "Chọn biến thể tay dọc thân đúng hình tham chiếu.",
+      "Kéo dài trước khi nâng; chiều cao phụ thuộc khả năng kiểm soát.",
+      "Sức nâng phân bố ở lưng, mông và đùi sau."
     ],
-    "risk": "Nâng quá cao hoặc giật chân có thể gây ép thắt lưng. Ngửa cằm mạnh làm cổ bị gập ra sau; cố giữ quá lâu dễ nín thở.",
-    "contra": "Không thực hiện khi nằm sấp hoặc duỗi lưng gây đau tăng, đau lan hoặc tê; đang chấn thương lưng, cổ, mới phẫu thuật bụng. Người mang thai tránh tư thế nằm sấp ép bụng.",
-    "modify": "Nâng từng chân thấp trong khi ngực nghỉ; hoặc chỉ nâng ngực và để chân xuống. Có thể giữ tay trên thảm để hỗ trợ; giảm độ cao trước khi giảm chất lượng hơi thở.",
-    "prepare": "Nằm sấp, chân mở rộng hông và vươn dài ra sau. Hai tay dọc thân, lòng bàn tay hướng vào trong hoặc xuống thảm. Trán đặt xuống, cổ nối dài với lưng.",
-    "enter": "Hít vào, vươn ngực về trước, kéo tay về phía gót và nâng ngực thấp. Nếu lưng vẫn dễ chịu, nâng hai chân thấp bằng sức cơ mông, đùi sau; giữ chân hướng dài ra sau, không giật lên.",
-    "hold": "Thở đều 2–3 nhịp. Giữ cổ dài, mắt nhìn xuống phía trước thảm. Cảm nhận sức làm việc dọc lưng và mặt sau chân, hai bên tương đối cân bằng; hạ bớt nếu thắt lưng bị kẹp hoặc nín thở.",
-    "exit": "Thở ra, hạ chân và ngực từ từ cùng lúc hoặc lần lượt có kiểm soát. Đặt má lên tay và thả lỏng toàn thân.",
-    "round2": "Vươn dài trước → nâng thấp → cổ nối dài → thở đều → hạ chậm. Lặp 2–3 lượt, có thể đổi sang nâng từng chân khi mỏi.",
-    "observe": "Nếu chân mở quá rộng hoặc học viên dồn lực vào thắt lưng, cho hạ xuống, đặt lại chân rộng hông và chọn độ nâng thấp hơn. Không dùng tay kéo chân học viên lên cao.",
-    "counter": "Nằm sấp nghỉ rồi trở về bốn điểm trung lập. Có thể thực hiện vài chuyển động Mèo nhẹ hoặc Em bé nhẹ nếu phù hợp; không ép cột sống sang cực đối diện."
+    "note": "Giáo trình cung cấp các biến thể Cào cào ở phụ lục trang 150, không có mục hướng dẫn đầy đủ như Rắn hổ mang. Bản này chọn nâng ngực và chân, tay dọc thân; không ghép cách đặt tay dưới chậu của một số trường phái vào cùng lời hô. Có thể dạy nửa Cào cào trước.",
+    "teacherDetail": {
+      "sanskrit": "Salabhasana · Locust Pose",
+      "demo": "Làm mẫu nằm sấp, tay dọc thân, nâng ngực và chân thấp rồi hạ xuống. Làm thêm biến thể nâng từng chân hoặc chỉ nâng ngực để học viên lựa chọn.",
+      "risk": "Nâng quá cao hoặc giật chân có thể gây ép thắt lưng. Ngửa cằm mạnh làm cổ bị gập ra sau; cố giữ quá lâu dễ nín thở.",
+      "contra": "Không thực hiện khi nằm sấp hoặc duỗi lưng gây đau tăng, đau lan hoặc tê; đang chấn thương lưng, cổ, mới phẫu thuật bụng. Người mang thai tránh tư thế nằm sấp ép bụng.",
+      "modify": "Nâng từng chân thấp trong khi ngực nghỉ; hoặc chỉ nâng ngực và để chân xuống. Có thể giữ tay trên thảm để hỗ trợ; giảm độ cao trước khi giảm chất lượng hơi thở."
+    }
   },
   {
     "name": "Cánh cung",
-    "sanskrit": "Dhanurasana · Bow Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Cánh cung — Dhanurasana.",
+    "benefit": "Tư thế mở ngực, giãn mặt trước hông và đùi; làm mạnh cơ lưng và vai.",
+    "safety": [
+      "Kéo quá mạnh có thể đau lưng, vai hoặc gối.",
+      "Ai đang tổn thương các vùng này hoặc mới mổ bụng, không thực hiện.",
+      "Chưa với tới cổ chân, chọn nửa Cánh cung."
+    ],
+    "prepare": [
+      "Nằm sấp, hai chân rộng bằng hông.",
+      "Co hai gối, đưa gót về mông.",
+      "Vươn tay ra sau, nắm cổ chân.",
+      "Giữ hai gối không tách rộng."
+    ],
+    "enter": [
+      "Hít vào, đạp cổ chân ra sau vào tay.",
+      "Mở vai, nâng xương ức.",
+      "Nâng ngực và đùi vừa sức.",
+      "Giữ tay dài, không giật kéo."
+    ],
+    "hold": [
+      "Giữ hai gối rộng bằng hông.",
+      "Vươn ngực về trước, chân về sau.",
+      "Cổ dài, nhìn chếch trước.",
+      "Thở đều trong ba nhịp."
+    ],
+    "exit": [
+      "Thở ra, giảm sức đạp của chân.",
+      "Hạ ngực và đùi xuống.",
+      "Thả cổ chân, duỗi hai chân.",
+      "Đặt má lên tay, nghỉ."
+    ],
+    "repeat": [
+      "Hít vào, chân đạp ra sau, ngực nâng lên.",
+      "Giữ gối rộng bằng hông, thở đều.",
+      "Thở ra, hạ xuống, thả tay."
+    ],
+    "counter": [
+      "Nằm sấp nghỉ vài hơi thở.",
+      "Chống tay, về bốn điểm.",
+      "Thu mông về gót nếu thoải mái."
+    ],
+    "fixes": [
       [
-        151,
-        1,
-        "Cánh cung"
+        "Dùng tay giật chân",
+        "Đạp chân vào tay. Để tay dài."
+      ],
+      [
+        "Gối mở quá rộng",
+        "Thu gối về khoảng cách hông."
+      ],
+      [
+        "Ngực không mở, lưng bị ép",
+        "Giảm độ nâng. Vươn ngực về trước."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Cánh cung, phối hợp sức chân và lưng để mở ngực và kéo giãn mặt trước thân trong biên độ vừa sức.",
-    "demo": "Làm mẫu co gối, nắm cổ chân, dùng chân đẩy ra sau để ngực nâng lên rồi hạ xuống có kiểm soát. Nhấn mạnh không giật tay kéo cổ chân và không cố đưa gối quá cao.",
-    "benefits": [
-      "Kéo giãn vùng ngực, mặt trước vai, hông và đùi trước.",
-      "Rèn sức cơ lưng và sự phối hợp giữa tay, chân, thân người trong tư thế ngả lưng."
+    "focus": [
+      "Nắm cổ chân, không kéo các ngón chân.",
+      "Theo giáo trình: dùng sức đạp của chân phối hợp mở vai, nâng xương ức.",
+      "Hai gối giữ khoảng cách hông; bụng vẫn tiếp xúc thảm."
     ],
-    "risk": "Giật tay, mở gối quá rộng hoặc nâng quá cao có thể gây ép thắt lưng, căng vai và đau gối. Áp lực lên bụng có thể làm khó chịu và hạn chế hơi thở.",
-    "contra": "Không thực hiện khi đang đau hoặc chấn thương lưng, vai, gối; mới phẫu thuật bụng, có thoát vị thành bụng chưa được đánh giá hoặc không chịu được áp lực bụng. Người mang thai không thực hiện bản nằm sấp này.",
-    "modify": "Chọn nửa Cánh cung với một chân, bên còn lại duỗi trên thảm; hoặc trở lại Cào cào thấp. Đai vòng quanh cổ chân có thể hỗ trợ với tới khi giáo viên biết cách đặt đai, nhưng không dùng đai để kéo mạnh tăng biên độ.",
-    "prepare": "Nằm sấp, chân mở rộng hông. Co hai gối, đưa gót hướng về mông, với tay nắm vùng cổ chân. Giữ vai thoải mái, không nắm ở các ngón chân để kéo.",
-    "enter": "Hít vào, nhẹ nhàng đẩy cổ chân về sau vào bàn tay, để sức đẩy của chân hỗ trợ nâng ngực. Kéo dài thân về trước và chân về sau, nâng đùi vừa phải khi lưng, vai, gối đều dễ chịu.",
-    "hold": "Thở tự nhiên 2–3 nhịp; không cố hít sâu đến mức bị ép bụng. Giữ cổ dài, mắt nhìn chếch trước. Gối không trượt rộng thêm; nếu căng đau gối, lưng hoặc vai, giảm độ nâng và thoát thế.",
-    "exit": "Thở ra, giảm sức đẩy của chân, từ từ hạ đùi và ngực xuống. Thả cổ chân, duỗi chân và đặt tay dưới trán nghỉ.",
-    "round2": "Nắm cổ chân → chân đẩy ra sau → ngực mở vừa sức → thở đều → hạ chân, hạ ngực rồi thả tay. Lặp 2–3 lượt có nghỉ; chọn nửa Cánh cung hoặc Cào cào khi cần.",
-    "observe": "Nhận biết gối có mở rộng, vai bị kéo đau hoặc thắt lưng bị ép không. Nếu học viên không với tới cổ chân, đổi biến thể; không kéo tay hoặc chân họ vào vị trí.",
-    "counter": "Nằm sấp thả lỏng vài hơi thở, trở về bốn điểm trung lập rồi Em bé nhẹ nếu không khó chịu ở gối hoặc lưng."
+    "note": "Không ép hai gối khép sát nếu làm đau lưng hoặc gối. Dây đai chỉ hỗ trợ với tới và giữ vị trí, không dùng để giật kéo tăng biên độ.",
+    "teacherDetail": {
+      "sanskrit": "Dhanurasana · Bow Pose",
+      "demo": "Làm mẫu co gối, nắm cổ chân, dùng chân đẩy ra sau để ngực nâng lên rồi hạ xuống có kiểm soát. Nhấn mạnh không giật tay kéo cổ chân và không cố đưa gối quá cao.",
+      "risk": "Giật tay, mở gối quá rộng hoặc nâng quá cao có thể gây ép thắt lưng, căng vai và đau gối. Áp lực lên bụng có thể làm khó chịu và hạn chế hơi thở.",
+      "contra": "Không thực hiện khi đang đau hoặc chấn thương lưng, vai, gối; mới phẫu thuật bụng, có thoát vị thành bụng chưa được đánh giá hoặc không chịu được áp lực bụng. Người mang thai không thực hiện bản nằm sấp này.",
+      "modify": "Chọn nửa Cánh cung với một chân, bên còn lại duỗi trên thảm; hoặc trở lại Cào cào thấp. Đai vòng quanh cổ chân có thể hỗ trợ với tới khi giáo viên biết cách đặt đai, nhưng không dùng đai để kéo mạnh tăng biên độ."
+    }
   },
   {
     "name": "Ngồi vặn",
-    "sanskrit": "Ardha Matsyendrasana · Biến thể ngồi vặn đơn giản",
-    "images": [
+    "intro": "Chúng ta thực hiện Ngồi vặn — Ardha Matsyendrasana. Bắt đầu bên trái.",
+    "benefit": "Tư thế duy trì sự linh hoạt của cột sống; mở vai và giãn các cơ hai bên thân.",
+    "safety": [
+      "Vặn mạnh có thể gây đau lưng và gối.",
+      "Ai có tổn thương cột sống hoặc đau lan, tê chân, xin báo tôi.",
+      "Có thể duỗi chân dưới và xoay nhẹ."
+    ],
+    "prepare": [
+      "Ngồi, gập chân phải, gót gần hông trái.",
+      "Bắt chân trái qua gối phải.",
+      "Đặt bàn chân trái vững trên thảm.",
+      "Giữ hai xương ngồi chạm thảm.",
+      "Tay trái chống nhẹ sau lưng."
+    ],
+    "enter": [
+      "Hít vào, vươn tay phải lên.",
+      "Kéo dài cột sống, nâng ngực.",
+      "Thở ra, xoay thân nhẹ sang trái.",
+      "Đưa tay phải ôm gối trái.",
+      "Vai và đầu đi theo ngực."
+    ],
+    "hold": [
+      "Hít vào, kéo dài thân.",
+      "Thở ra, giữ góc vặn vừa sức.",
+      "Giữ hai xương ngồi vững.",
+      "Vai thả lỏng, thở đều ba nhịp."
+    ],
+    "exit": [
+      "Hít vào, kéo dài thân.",
+      "Thở ra, xoay về chính diện.",
+      "Thả tay, duỗi chân."
+    ],
+    "otherSide": [
+      "Đổi chân: chân trái dưới, chân phải bắt chéo.",
+      "Tay phải chống sau lưng.",
+      "Hít vào, vươn tay trái, kéo dài thân.",
+      "Thở ra, xoay ngực sang phải, ôm gối phải.",
+      "Thở đều, hai xương ngồi chạm thảm.",
+      "Thở ra, trở về giữa, duỗi chân."
+    ],
+    "repeat": [
+      "Ngồi vững, hít vào kéo dài.",
+      "Thở ra, xoay ngực vừa sức.",
+      "Giữ hơi thở đều.",
+      "Thở ra, trở về giữa, đổi bên."
+    ],
+    "counter": [
+      "Duỗi hai chân ra trước.",
+      "Ngồi thẳng, thả lỏng vai.",
+      "Thở tự nhiên."
+    ],
+    "fixes": [
       [
-        152,
-        4,
-        "Ngồi vặn – tư thế tham chiếu trong giáo trình"
+        "Một bên mông nhấc khỏi thảm",
+        "Duỗi chân dưới. Giữ hai xương ngồi xuống."
+      ],
+      [
+        "Gù lưng, dùng tay kéo mạnh",
+        "Nới tay. Hít vào, kéo dài thân."
+      ],
+      [
+        "Quay cổ trước, ngực chưa xoay",
+        "Để ngực xoay trước. Đầu đi theo nhẹ."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Ngồi vặn. Hãy ưu tiên ngồi vững, kéo dài cột sống và xoay nhẹ theo hơi thở, không dùng tay để ép người vặn sâu.",
-    "demo": "Làm mẫu với chân dưới duỗi và một gối co, kéo dài thân, xoay ngực rồi trở về giữa. Cho thấy rõ tay phía trước chỉ ôm gối nhẹ; làm mẫu cả hai bên.",
-    "benefits": [
-      "Duy trì chuyển động xoay có kiểm soát của thân, nhất là vùng lưng ngực.",
-      "Kéo giãn nhẹ cơ mông, cơ lưng và hai bên thân; rèn cảm nhận thân người và hơi thở khi xoay."
+    "focus": [
+      "Bản chuẩn có chân dưới gập; chân dưới duỗi là cải biên được giáo trình nêu.",
+      "Chuẩn bị nền ngồi trước, kéo dài rồi mới xoay.",
+      "Tay hỗ trợ, không làm đòn bẩy ép lưng; cả hai bên đều được hướng dẫn."
     ],
-    "risk": "Vặn khi lưng đã gù hoặc dùng khuỷu kéo gối làm đòn bẩy mạnh có thể gây khó chịu ở lưng, hông, gối và cổ. Không cố tạo chuyển động xoay lớn ở vùng thắt lưng.",
-    "contra": "Không thực hiện vặn sâu khi đang có đau lưng cấp, đau lan hoặc tê, chấn thương cột sống hay mới phẫu thuật bụng. Người loãng xương hoặc có gãy lún đốt sống cần bài riêng. Khi mang thai, tránh vặn kín ép bụng và chọn biến thể được hướng dẫn phù hợp.",
-    "modify": "Ngồi trên chăn gấp hoặc ghế, giữ chân dưới duỗi. Có thể để chân co ở cùng phía, chưa bắt chéo chân; ôm gối bằng tay thay vì đưa khuỷu ra ngoài gối. Giảm góc xoay, giữ mặt cùng hướng ngực.",
-    "prepare": "Ngồi, chân trái duỗi, gối phải co; đặt bàn chân phải trên thảm ở vị trí thoải mái, có thể bắt qua ngoài chân trái nếu hông và gối cho phép. Hai xương ngồi vững. Tay phải chống nhẹ phía sau, tay trái ôm gối phải.",
-    "enter": "Hít vào, nâng dài thân người. Thở ra, xoay ngực nhẹ sang phải, giữ vùng chậu tương đối ổn định và không gắng xoắn thắt lưng. Đầu đi theo ngực trong biên độ dễ chịu, không quay cổ trước để cố nhìn ra sau.",
-    "hold": "Mỗi lần hít vào, giữ thân vươn dài; mỗi lần thở ra, duy trì góc xoay đang dễ chịu, không bắt buộc vặn thêm. Thở đều 3–5 nhịp. Vai thả lỏng, bụng không bị ép đến mức khó thở.",
-    "exit": "Hít vào, giữ thân dài. Thở ra, xoay ngực về giữa, thả tay và duỗi chân. Đặt lại nền ngồi rồi thực hiện bên đối diện với cùng mức kiểm soát.",
-    "round2": "Ngồi vững → hít vào kéo dài → thở ra xoay ngực → thở đều → trở về giữa. Một lượt gồm cả hai bên; lặp 2–3 lượt với góc xoay phù hợp, không ép hai bên phải giống nhau.",
-    "observe": "Nếu xương ngồi nhấc hoặc lưng gù, kê cao chỗ ngồi và giảm bắt chéo chân. Nếu học viên kéo gối mạnh hoặc vặn chủ yếu bằng cổ, cho nới tay, quay về giữa và bắt đầu lại từ kéo dài thân.",
-    "counter": "Ngồi thẳng ở Cây gậy hoặc ngồi xếp chân thoải mái, thở tự nhiên. Thực hiện bên đối diện để cân bằng vận động; không vặn ngược mạnh ngay lập tức để ‘bù’."
+    "note": "Giáo trình trang 116 bắt đầu từ quỳ Kim cương, đưa mông sang bên rồi bắt chéo chân. Có thể hướng dẫn sắp chân trực tiếp khi ngồi như lời hô này, để học viên dễ làm theo. Giữ nguyên hướng bên trái trong cả vị trí chân, tay và chiều xoay; không gắng tạo góc xoắn lớn ở thắt lưng.",
+    "teacherDetail": {
+      "sanskrit": "Ardha Matsyendrasana · Biến thể ngồi vặn đơn giản",
+      "demo": "Làm mẫu với chân dưới duỗi và một gối co, kéo dài thân, xoay ngực rồi trở về giữa. Cho thấy rõ tay phía trước chỉ ôm gối nhẹ; làm mẫu cả hai bên.",
+      "risk": "Vặn khi lưng đã gù hoặc dùng khuỷu kéo gối làm đòn bẩy mạnh có thể gây khó chịu ở lưng, hông, gối và cổ. Không cố tạo chuyển động xoay lớn ở vùng thắt lưng.",
+      "contra": "Không thực hiện vặn sâu khi đang có đau lưng cấp, đau lan hoặc tê, chấn thương cột sống hay mới phẫu thuật bụng. Người loãng xương hoặc có gãy lún đốt sống cần bài riêng. Khi mang thai, tránh vặn kín ép bụng và chọn biến thể được hướng dẫn phù hợp.",
+      "modify": "Ngồi trên chăn gấp hoặc ghế, giữ chân dưới duỗi. Có thể để chân co ở cùng phía, chưa bắt chéo chân; ôm gối bằng tay thay vì đưa khuỷu ra ngoài gối. Giảm góc xoay, giữ mặt cùng hướng ngực."
+    }
   },
   {
     "name": "Ngồi gập",
-    "sanskrit": "Paschimottanasana · Seated Forward Bend",
-    "images": [
+    "intro": "Chúng ta thực hiện Ngồi gập thân — Paschimottanasana.",
+    "benefit": "Tư thế giãn cơ đùi sau, bắp chân và vùng lưng; giúp nhận biết chuyển động gập tại hông.",
+    "safety": [
+      "Ép gập sâu có thể căng gân kheo và đau lưng.",
+      "Ai đang tổn thương lưng hoặc đau lan, tê chân, xin báo tôi.",
+      "Có thể co gối và đặt tay gần thân."
+    ],
+    "prepare": [
+      "Ngồi Cây gậy, hai chân duỗi trước.",
+      "Hai bàn chân hướng lên, chân khép vừa sức.",
+      "Giữ hai xương ngồi vững.",
+      "Co nhẹ gối nếu đùi sau căng."
+    ],
+    "enter": [
+      "Hít vào, vươn hai tay lên.",
+      "Nâng ngực, kéo dài cột sống.",
+      "Thở ra, gập thân từ hông.",
+      "Đặt tay ở cẳng chân hoặc bàn chân."
+    ],
+    "hold": [
+      "Kéo dài lưng, thả lỏng vai.",
+      "Giữ cổ theo đường lưng.",
+      "Không kéo người xuống bằng tay.",
+      "Thở đều trong ba nhịp."
+    ],
+    "exit": [
+      "Thả bớt tay, giữ thân dài.",
+      "Hít vào, nâng thân chậm về ngồi thẳng.",
+      "Thở ra, hạ tay, thả lỏng."
+    ],
+    "repeat": [
+      "Hít vào, vươn tay, kéo dài thân.",
+      "Thở ra, gập từ hông.",
+      "Thở đều, không ép sâu.",
+      "Hít vào, nâng thân; thở ra, hạ tay."
+    ],
+    "counter": [
+      "Ngồi thẳng, co nhẹ hai gối.",
+      "Thả lỏng vai và chân.",
+      "Thở tự nhiên."
+    ],
+    "fixes": [
       [
-        155,
-        3,
-        "Ngồi gập – điều chỉnh độ gập theo khả năng"
+        "Gù lưng để cố chạm bàn chân",
+        "Co gối. Đặt tay gần thân, kéo dài lưng."
+      ],
+      [
+        "Hai vai sát tai",
+        "Nới tay, hạ vai."
+      ],
+      [
+        "Tê chân hoặc đau nhói gần xương ngồi",
+        "Giảm độ gập. Trở về ngồi thẳng."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Ngồi gập. Hãy kéo dài thân rồi gập từ khớp hông; không lấy việc trán chạm gối hay tay chạm bàn chân làm tiêu chuẩn.",
-    "demo": "Làm mẫu ngồi thẳng, co gối nhẹ, kéo dài lưng và nghiêng thân từ hông. Làm rõ cách dùng đai hoặc đặt tay trên cẳng chân; không kéo tay để ép ngực xuống.",
-    "benefits": [
-      "Kéo giãn cơ đùi sau và bắp chân theo mức duỗi gối, đồng thời vận động gập tại hông.",
-      "Rèn cảm nhận vùng hông–lưng, khả năng điều hòa hơi thở và thả lỏng trong tư thế."
+    "focus": [
+      "Theo giáo trình: bắt đầu từ Cây gậy, hít vào vươn tay, thở ra gập.",
+      "Co gối là cải biên, không phải lỗi kỹ thuật.",
+      "Ưu tiên khoảng thở và lực căng vừa; độ gập không phải tiêu chí chấm duy nhất."
     ],
-    "risk": "Cố giữ gối thẳng và kéo bàn chân dễ gây căng quá mức đùi sau hoặc dồn gập vào thắt lưng. Đau lan, tê hay cảm giác kéo giật phía sau chân không phải dấu hiệu cần cố vượt qua.",
-    "contra": "Không thực hiện gập sâu khi đang đau lưng cấp, đau lan hoặc tê; có tổn thương gân kheo đang đau. Người loãng xương hoặc gãy lún đốt sống cần tránh gập cột sống chịu lực và cần hướng dẫn riêng. Khi mang thai cần mở chân, chừa bụng và dùng biến thể phù hợp.",
-    "modify": "Ngồi trên chăn gấp, co gối, có thể kê gối mềm dưới gối. Đặt tay trên đùi hoặc cẳng chân; dùng đai qua bàn chân để giữ chiều dài thân, không để kéo mạnh. Có thể chỉ tập ngồi thẳng và nghiêng thân một đoạn nhỏ.",
-    "prepare": "Ngồi Cây gậy, hai chân hướng ra trước, bàn chân ở vị trí thoải mái. Co nhẹ gối nếu đùi sau căng hoặc khó ngồi thẳng. Đặt hai xương ngồi vững, hai tay bên thân.",
-    "enter": "Hít vào, kéo dài cột sống và nâng ngực nhẹ. Thở ra, nghiêng thân từ hông về phía đùi, giữ gối co khi cần. Tay đặt ở vị trí với tới được mà vai và cổ còn thả lỏng; không kéo người xuống bằng tay.",
-    "hold": "Duy trì hơi thở đều 3–5 nhịp, cảm nhận lực căng vừa ở phía sau chân. Bụng có không gian thở, cổ theo đường lưng. Nếu thắt lưng bị kéo đau hoặc chân tê, giảm độ gập, co thêm gối hoặc thoát thế.",
-    "exit": "Thả bớt tay, hít vào và dùng sức thân người nâng về ngồi thẳng chậm rãi, không giật lưng. Thả lỏng vai và chân.",
-    "round2": "Ngồi vững → hít vào kéo dài → thở ra gập từ hông → thở đều → nâng thân chậm. Lặp 2–3 lượt với cùng mức dễ chịu; không ép xuống sâu hơn ở mỗi lượt.",
-    "observe": "Nếu lưng gù mạnh hoặc vai bị kéo về tai, cho co gối, kê chỗ ngồi cao hơn và đặt tay gần thân. Nếu cảm giác căng tập trung vào một điểm gân gần xương ngồi, giảm biên độ, không ấn lưng học viên xuống.",
-    "counter": "Trở về Cây gậy hoặc ngồi co gối thả lỏng. Có thể nằm ngửa nghỉ, gối co và bàn chân đặt thảm; không cần lập tức ngả lưng sâu."
+    "note": "Khi tay khó chạm chân, dùng đai để duy trì chiều dài thân, không kéo mạnh. Người có loãng xương, gãy lún đốt sống hoặc bệnh lý đĩa đệm có triệu chứng cần bài điều chỉnh riêng. Câu ‘đai chậu đổ ra sau’ ở trang 106 cần hỏi lại giáo viên về ý định căn chỉnh; lời hô ở đây dùng ‘kéo dài thân, gập từ hông’ để dễ thực hiện và tránh cuộn lưng cưỡng ép.",
+    "teacherDetail": {
+      "sanskrit": "Paschimottanasana · Seated Forward Bend",
+      "demo": "Làm mẫu ngồi thẳng, co gối nhẹ, kéo dài lưng và nghiêng thân từ hông. Làm rõ cách dùng đai hoặc đặt tay trên cẳng chân; không kéo tay để ép ngực xuống.",
+      "risk": "Cố giữ gối thẳng và kéo bàn chân dễ gây căng quá mức đùi sau hoặc dồn gập vào thắt lưng. Đau lan, tê hay cảm giác kéo giật phía sau chân không phải dấu hiệu cần cố vượt qua.",
+      "contra": "Không thực hiện gập sâu khi đang đau lưng cấp, đau lan hoặc tê; có tổn thương gân kheo đang đau. Người loãng xương hoặc gãy lún đốt sống cần tránh gập cột sống chịu lực và cần hướng dẫn riêng. Khi mang thai cần mở chân, chừa bụng và dùng biến thể phù hợp.",
+      "modify": "Ngồi trên chăn gấp, co gối, có thể kê gối mềm dưới gối. Đặt tay trên đùi hoặc cẳng chân; dùng đai qua bàn chân để giữ chiều dài thân, không để kéo mạnh. Có thể chỉ tập ngồi thẳng và nghiêng thân một đoạn nhỏ."
+    }
   },
   {
     "name": "Đứng trên vai",
-    "sanskrit": "Salamba Sarvangasana · Supported Shoulderstand",
-    "images": [
+    "intro": "Chúng ta thực hiện Đứng trên vai — Salamba Sarvangasana.",
+    "benefit": "Tư thế rèn cơ bụng và khả năng nâng đỡ thân bằng vai, cánh tay; tăng kiểm soát cơ thể.",
+    "safety": [
+      "Tư thế có thể gây áp lực lên cổ.",
+      "Ai đau cổ, có tăng nhãn áp hoặc huyết áp chưa kiểm soát, không thực hiện.",
+      "Chưa đủ điều kiện, chọn nằm ngửa nâng chân."
+    ],
+    "prepare": [
+      "Nằm ngửa, đầu ở chính giữa.",
+      "Hai tay dọc thân, lòng bàn tay úp.",
+      "Khép hai chân vừa sức.",
+      "Giữ đầu đứng yên trong suốt tư thế."
+    ],
+    "enter": [
+      "Co hai gối về ngực.",
+      "Thở ra, nhấn tay, nâng hông chậm.",
+      "Hai tay đỡ lưng.",
+      "Thu hai khuỷu vào vừa sức.",
+      "Nâng thân trên nền vai và cánh tay.",
+      "Từ từ duỗi hai chân lên."
+    ],
+    "hold": [
+      "Nhấn cánh tay và khuỷu xuống.",
+      "Giữ bụng, vươn chân lên.",
+      "Mặt thả lỏng, không quay đầu.",
+      "Thở đều, không ép cằm."
+    ],
+    "exit": [
+      "Co hai gối về phía trán, không ép.",
+      "Khi kiểm soát được thân, đặt tay xuống thảm.",
+      "Thở ra, hạ từng phần lưng chậm.",
+      "Hạ bàn chân, nằm nghỉ."
+    ],
+    "repeat": [
+      "Co gối, nhấn tay, nâng hông.",
+      "Tay đỡ lưng, vươn chân lên.",
+      "Đầu đứng yên, thở đều.",
+      "Co gối, hạ lưng chậm."
+    ],
+    "counter": [
+      "Nằm ngửa, cổ ở giữa.",
+      "Co gối nếu cần, thả lỏng vai.",
+      "Thở đều trước khi đổi tư thế."
+    ],
+    "fixes": [
       [
-        149,
-        2,
-        "Đứng trên vai"
+        "Khuỷu trượt rộng, lưng tụt",
+        "Xuống thế. Đặt lại nền vai và khuỷu."
+      ],
+      [
+        "Mặt căng, hơi thở bị nén",
+        "Co gối. Hạ lưng chậm, nghỉ."
+      ],
+      [
+        "Quay đầu để nhìn giáo viên",
+        "Giữ đầu đứng yên. Nghe lời hướng dẫn."
       ]
     ],
-    "intro": "Chúng ta sẽ tìm hiểu Đứng trên vai. Đây là tư thế đảo ngược cần nền vai và cánh tay vững; người chưa đủ điều kiện sẽ dùng biến thể nằm ngửa nâng chân, không đưa tải lên cổ.",
-    "demo": "Làm mẫu cách chuẩn bị chỗ đỡ vai, nâng hông, đặt tay đỡ lưng, giữ và cuộn lưng xuống có kiểm soát. Nói trước rằng trong lúc đang giữ thế, học viên không quay đầu để nhìn giáo viên.",
-    "benefits": [
-      "Rèn sức cơ bụng và khả năng phối hợp vai, cánh tay khi nâng đỡ thân.",
-      "Rèn kiểm soát cơ thể trong tư thế đảo ngược."
+    "focus": [
+      "Nền chịu lực là vai và cánh tay; không ép thân thẳng bằng cổ.",
+      "Theo giáo trình: co gối nâng hông, tay đỡ lưng; thoát thế cuộn lưng xuống chậm.",
+      "Chăn đỡ vai cần được giáo viên đặt và kiểm tra trước khi vào thế."
     ],
-    "risk": "Vai không đủ điểm tựa, khuỷu trượt rộng hoặc cố ép cằm vào ngực có thể gây quá tải cổ và làm khó thở. Quay đầu khi đang chịu tải là nguy cơ cần tránh.",
-    "contra": "Không thực hiện khi đau hoặc chấn thương cổ, bệnh lý cột sống cổ có triệu chứng, tăng nhãn áp hoặc mới phẫu thuật mắt. Người huyết áp cao chưa kiểm soát, bệnh tim mạch, loãng xương hoặc có vấn đề thăng bằng cần được đánh giá trước. Người mới không thử bản đầy đủ; người mang thai cần hướng dẫn riêng.",
-    "modify": "Nằm ngửa nâng từng chân hoặc hai chân khi vẫn thở thoải mái, đầu và vai ở trên thảm. Đó là bài thay thế, không phải Đứng trên vai hoàn chỉnh. Chăn gấp đỡ vai cần giáo viên đặt và kiểm tra trực tiếp, không tự kê tùy tiện để cố vào thế.",
-    "prepare": "Nằm ngửa, tay dọc thân, chân co để bắt đầu. Nếu dùng chăn, giáo viên sắp chăn phẳng chắc dưới vai và cánh tay, đầu ở thảm thấp hơn, cổ không nằm trên mép cứng. Đầu đặt giữa, không ép cằm và không xoay đầu.",
-    "enter": "Thở ra, kích hoạt cơ bụng, co gối về thân, nhấn tay và cuộn hông lên có kiểm soát, không đá chân lấy đà. Đặt tay đỡ lưng, thu khuỷu vừa sức. Khi vai, tay và thân đã ổn định, từ từ hướng chân lên; không kéo thân thẳng bằng cách ép cổ.",
-    "hold": "Duy trì lực nhấn vai, cánh tay và khuỷu, hai tay hỗ trợ lưng. Thở tự nhiên trong vài nhịp ngắn theo khả năng. Giữ đầu đứng yên, mặt mềm; không cố ép cằm. Nếu có nén cổ, khó thở, đau đầu hoặc chóng mặt, thoát thế có kiểm soát.",
-    "exit": "Co gối, hạ chân về phía trước thân trong khả năng kiểm soát. Khi đã có thể hạ lưng, đưa tay xuống thảm làm điểm đỡ và cuộn từng phần lưng xuống chậm rãi, sau đó hạ bàn chân. Không thả rơi thân hoặc quay đầu khi hông còn nâng.",
-    "round2": "Vai và tay đỡ thân → cổ không bị ép → giữ ngắn, thở đều → co gối, cuộn lưng xuống. Lặp 2–3 lượt với nghỉ giữa các lượt; dùng bài nằm ngửa nâng chân ở các lượt sau nếu nền vai đã mỏi. Không cố hoàn thành số lượt bằng cách chịu tải vào cổ.",
-    "observe": "Quan sát khuỷu có trượt rộng, mặt có căng và hơi thở có bị nén không. Nếu xuất hiện, hướng dẫn hạ xuống rồi mới chỉnh nền; không nâng hoặc kéo chân học viên để ép thẳng thân.",
-    "counter": "Nằm ngửa trung lập, gối co nếu cần, thở chậm đến khi dễ chịu. Chỉ cân nhắc Con cá thấp hoặc có hỗ trợ sau khi đã nghỉ và cổ không đau; không bắt buộc ngửa cổ để bù tư thế."
+    "note": "Tay chỉ rời lưng khi đã có thể hạ thân có kiểm soát. Người mới, người có chấn thương cổ, tăng nhãn áp hoặc bệnh lý cần hạn chế đảo ngược dùng bài thay thế. Giữ ngắn theo sức, không bắt buộc đủ số nhịp hay số lượt. Sau nghỉ trung lập, có thể dùng Con cá thấp khi cổ và lưng dễ chịu.",
+    "teacherDetail": {
+      "sanskrit": "Salamba Sarvangasana · Supported Shoulderstand",
+      "demo": "Làm mẫu cách chuẩn bị chỗ đỡ vai, nâng hông, đặt tay đỡ lưng, giữ và cuộn lưng xuống có kiểm soát. Nói trước rằng trong lúc đang giữ thế, học viên không quay đầu để nhìn giáo viên.",
+      "risk": "Vai không đủ điểm tựa, khuỷu trượt rộng hoặc cố ép cằm vào ngực có thể gây quá tải cổ và làm khó thở. Quay đầu khi đang chịu tải là nguy cơ cần tránh.",
+      "contra": "Không thực hiện khi đau hoặc chấn thương cổ, bệnh lý cột sống cổ có triệu chứng, tăng nhãn áp hoặc mới phẫu thuật mắt. Người huyết áp cao chưa kiểm soát, bệnh tim mạch, loãng xương hoặc có vấn đề thăng bằng cần được đánh giá trước. Người mới không thử bản đầy đủ; người mang thai cần hướng dẫn riêng.",
+      "modify": "Nằm ngửa nâng từng chân hoặc hai chân khi vẫn thở thoải mái, đầu và vai ở trên thảm. Đó là bài thay thế, không phải Đứng trên vai hoàn chỉnh. Chăn gấp đỡ vai cần giáo viên đặt và kiểm tra trực tiếp, không tự kê tùy tiện để cố vào thế."
+    }
   },
   {
     "name": "Cái cày",
-    "sanskrit": "Halasana · Plow Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Cái cày — Halasana.",
+    "benefit": "Tư thế giãn mặt sau thân và chân; rèn kiểm soát cơ bụng khi chuyển vào tư thế đảo ngược.",
+    "safety": [
+      "Tư thế có thể gây áp lực lên cổ và lưng.",
+      "Ai đau cổ, loãng xương, tăng nhãn áp hoặc huyết áp chưa kiểm soát, không thực hiện.",
+      "Không ép chân chạm sàn sau đầu."
+    ],
+    "prepare": [
+      "Nằm ngửa, đầu ở giữa.",
+      "Hai tay dọc thân, lòng bàn tay úp.",
+      "Chừa khoảng trống phía sau đầu.",
+      "Đầu không quay trong khi tập."
+    ],
+    "enter": [
+      "Co gối về ngực.",
+      "Thở ra, nhấn tay, cuộn hông lên.",
+      "Hai tay đỡ lưng.",
+      "Đưa chân chậm về phía sau đầu.",
+      "Đặt mũi chân lên sàn hoặc điểm đỡ nếu với tới.",
+      "Có thể giữ gối co."
+    ],
+    "hold": [
+      "Tiếp tục nâng đỡ hông.",
+      "Giữ tay đỡ lưng khi chân chưa có điểm tựa.",
+      "Đầu đứng yên, không ép cằm.",
+      "Thở đều, giữ vừa sức."
+    ],
+    "exit": [
+      "Co gối, giảm lực kéo của chân.",
+      "Kiểm soát thân rồi đặt tay xuống thảm.",
+      "Thở ra, cuộn lưng xuống chậm.",
+      "Hạ bàn chân, nằm nghỉ."
+    ],
+    "repeat": [
+      "Co gối, nâng hông, tay đỡ lưng.",
+      "Hạ chân sau đầu trong tầm kiểm soát.",
+      "Thở đều, không quay đầu.",
+      "Co gối, hạ lưng chậm."
+    ],
+    "counter": [
+      "Nằm ngửa, cổ trung lập.",
+      "Thả lỏng vai và lưng.",
+      "Đợi hơi thở ổn định."
+    ],
+    "fixes": [
       [
-        149,
-        9,
-        "Cái cày"
+        "Cố ép ngón chân chạm sàn",
+        "Co gối. Giữ tay đỡ lưng, giảm độ hạ chân."
+      ],
+      [
+        "Nín thở, cổ bị nén",
+        "Thoát thế chậm, trở về nằm nghỉ."
+      ],
+      [
+        "Lưng rơi nhanh khi xuống",
+        "Co gối thêm. Nhấn tay, hạ chậm từng phần."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Cái cày trong mức kiểm soát được. Giữ cổ và hơi thở thoải mái quan trọng hơn việc đưa ngón chân chạm sàn phía sau đầu.",
-    "demo": "Làm mẫu chuyển từ Đứng trên vai đã ổn định sang hạ chân sau đầu, giữ thân được nâng đỡ rồi thoát thế. Chỉ rõ biến thể chân có điểm đỡ và trường hợp chưa nên chuyển sang Cái cày.",
-    "benefits": [
-      "Tạo lực kéo giãn phía sau thân và mặt sau chân theo mức hạ chân.",
-      "Rèn khả năng kiểm soát cơ bụng và chuyển tiếp chậm từ tư thế đảo ngược."
+    "focus": [
+      "Có thể vào trực tiếp từ nằm ngửa hoặc chuyển từ Đứng trên vai đã ổn định.",
+      "Nếu chân chưa tới sàn, giữ tay đỡ lưng và dùng điểm đỡ đã chuẩn bị.",
+      "Giữ cổ đứng yên, hông được đỡ và hơi thở thông thoáng."
     ],
-    "risk": "Cố đè chân chạm sàn khi hông chưa đủ linh hoạt có thể dồn tải vào cổ và làm khó thở. Đưa chân quá xa, quay đầu hoặc thả lưng xuống đột ngột đều làm tăng nguy cơ.",
-    "contra": "Không thực hiện khi có đau hoặc chấn thương cổ, bệnh cột sống có triệu chứng, loãng xương hoặc gãy lún đốt sống, tăng nhãn áp hay mới phẫu thuật mắt. Huyết áp cao chưa kiểm soát, bệnh tim mạch và thai kỳ cần đánh giá riêng. Người mới chưa đủ nền Đứng trên vai không tập bản đầy đủ.",
-    "modify": "Giữ gối co và chân được đỡ trên ghế chắc do giáo viên bố trí; tiếp tục dùng tay đỡ lưng khi cần. Nếu chưa kiểm soát được hông và cổ, chọn nằm ngửa co gối thay thế, không cố giữ chân lơ lửng sau đầu.",
-    "prepare": "Chỉ bắt đầu từ Đứng trên vai khi nền vai, tay và hơi thở còn ổn định. Đầu đặt giữa, không quay. Nếu dùng ghế đỡ chân, giáo viên đặt ghế chắc, đúng khoảng cách trước khi vào tư thế; không di chuyển đồ vội khi học viên đang chịu tải.",
-    "enter": "Thở ra, gập nhẹ tại hông, từ từ hạ chân về phía sau đầu. Có thể co gối. Giữ hông được nâng đỡ và tay tiếp tục đỡ lưng; chỉ đặt chân lên sàn hoặc điểm đỡ khi với tới nhẹ nhàng, không đạp hay ép chân xuống.",
-    "hold": "Thở tự nhiên trong vài nhịp ngắn. Giữ đầu đứng yên và khoảng cổ không bị chèn ép; vai, cánh tay duy trì nâng đỡ. Nếu khó thở, căng cổ hoặc mất điểm tựa, dừng giữ và thoát thế theo hướng dẫn.",
-    "exit": "Co gối để giảm đòn bẩy. Dùng tay và cơ bụng hỗ trợ, đưa tay xuống thảm khi thân đã được kiểm soát, cuộn lưng xuống từng phần chậm rãi và hạ chân. Không cố giữ chân thẳng nếu làm lưng rơi nhanh.",
-    "round2": "Cổ đứng yên → chân hạ trong tầm kiểm soát → không ép chạm sàn → thở đều → co gối, hạ lưng chậm. Lặp 2–3 lượt chỉ khi còn đủ sức và được giáo viên cho phép; bài nằm ngửa co gối là lựa chọn cho lượt cần giảm tải.",
-    "observe": "Nếu học viên rướn cổ, nín thở hoặc cố lấy chân làm điểm kéo thân, cho thoát thế và chọn mức dễ hơn. Không ấn lưng, ép chân hoặc kéo bàn chân xuống sàn.",
-    "counter": "Nằm ngửa trung lập và ổn định hơi thở, sau đó co gối nhẹ nếu dễ chịu. Không chuyển ngay sang ngửa cổ mạnh; Con cá chỉ là lựa chọn phù hợp cho một số người, không phải động tác bắt buộc."
+    "note": "Nếu dạy nối từ Đứng trên vai, bỏ các câu nâng hông từ nằm ngửa và bắt đầu bằng ‘Thở ra, hạ chân chậm sau đầu’. Ghế đỡ chân phải chắc và được bố trí trước; người mới chưa kiểm soát được thân không giữ chân lơ lửng sau đầu. Phụ lục giáo trình minh họa Cái cày; trình tự được đối chiếu thêm với bài online và hướng dẫn Halasana của Sivananda.",
+    "teacherDetail": {
+      "sanskrit": "Halasana · Plow Pose",
+      "demo": "Làm mẫu chuyển từ Đứng trên vai đã ổn định sang hạ chân sau đầu, giữ thân được nâng đỡ rồi thoát thế. Chỉ rõ biến thể chân có điểm đỡ và trường hợp chưa nên chuyển sang Cái cày.",
+      "risk": "Cố đè chân chạm sàn khi hông chưa đủ linh hoạt có thể dồn tải vào cổ và làm khó thở. Đưa chân quá xa, quay đầu hoặc thả lưng xuống đột ngột đều làm tăng nguy cơ.",
+      "contra": "Không thực hiện khi có đau hoặc chấn thương cổ, bệnh cột sống có triệu chứng, loãng xương hoặc gãy lún đốt sống, tăng nhãn áp hay mới phẫu thuật mắt. Huyết áp cao chưa kiểm soát, bệnh tim mạch và thai kỳ cần đánh giá riêng. Người mới chưa đủ nền Đứng trên vai không tập bản đầy đủ.",
+      "modify": "Giữ gối co và chân được đỡ trên ghế chắc do giáo viên bố trí; tiếp tục dùng tay đỡ lưng khi cần. Nếu chưa kiểm soát được hông và cổ, chọn nằm ngửa co gối thay thế, không cố giữ chân lơ lửng sau đầu."
+    }
   },
   {
     "name": "Con cá",
-    "sanskrit": "Matsyasana · Fish Pose",
-    "images": [
+    "intro": "Chúng ta thực hiện Con cá — Matsyasana.",
+    "benefit": "Tư thế mở vai và lồng ngực, giãn mặt trước thân; giúp cảm nhận hơi thở ở ngực.",
+    "safety": [
+      "Dồn lực lên đầu có thể gây ép cổ.",
+      "Ai đang đau cổ hoặc chóng mặt, không ngả đầu ra sau.",
+      "Có thể giữ cổ trung lập hoặc dùng gối đỡ đầu."
+    ],
+    "prepare": [
+      "Nằm ngửa, hai chân duỗi vừa sức.",
+      "Đưa hai bàn tay xuống dưới mông.",
+      "Lòng bàn tay úp, khuỷu gần thân.",
+      "Giữ vai xa tai."
+    ],
+    "enter": [
+      "Hít vào, nhấn khuỷu và cẳng tay.",
+      "Nâng ngực lên trước.",
+      "Nếu cổ dễ chịu, ngả đầu nhẹ.",
+      "Đỉnh đầu chỉ chạm nhẹ, tay vẫn nâng thân."
+    ],
+    "hold": [
+      "Tiếp tục nhấn khuỷu, mở ngực.",
+      "Không dồn trọng lượng lên đầu.",
+      "Thả lỏng gương mặt.",
+      "Thở êm trong ba nhịp."
+    ],
+    "exit": [
+      "Nhấn khuỷu, nâng đầu khỏi thảm.",
+      "Thu cằm nhẹ.",
+      "Thở ra, hạ ngực và đầu chậm.",
+      "Rút tay, trở về nằm ngửa."
+    ],
+    "repeat": [
+      "Hít vào, nhấn khuỷu, nâng ngực.",
+      "Giữ cổ thoải mái, thở êm.",
+      "Nhấn khuỷu, nâng đầu, thu cằm.",
+      "Thở ra, hạ xuống và nghỉ."
+    ],
+    "counter": [
+      "Giữ cổ trung lập, thả lỏng vai.",
+      "Co gối nếu lưng cần nghỉ.",
+      "Thở tự nhiên, về Savasana."
+    ],
+    "fixes": [
       [
-        150,
-        6,
-        "Con cá"
+        "Ngửa đầu trước, ngực chưa nâng",
+        "Nhấn khuỷu. Nâng ngực trước."
+      ],
+      [
+        "Trọng lượng dồn lên đỉnh đầu",
+        "Nâng đầu. Giữ cổ trung lập."
+      ],
+      [
+        "Vai nhún, thắt lưng bị ép",
+        "Hạ thấp ngực. Thả vai, co gối nếu cần."
       ]
     ],
-    "intro": "Chúng ta sẽ thực hành Con cá để nâng và mở lồng ngực. Lực nâng đến từ khuỷu tay, cẳng tay và lưng; không dồn trọng lượng lên đỉnh đầu.",
-    "demo": "Làm mẫu từ nằm ngửa, đặt tay dưới thân, nhấn khuỷu để nâng ngực, rồi hạ xuống. Cho học viên thấy bản cổ gần trung lập và bản đỉnh đầu chỉ tiếp xúc nhẹ với thảm khi cổ đủ thoải mái.",
-    "benefits": [
-      "Mở vùng ngực, mặt trước vai và tạo chuyển động duỗi vùng lưng ngực.",
-      "Rèn nhận biết sự giãn nở lồng ngực theo hơi thở."
+    "focus": [
+      "Theo góp ý buổi online: lực nâng từ khuỷu/cẳng tay, ngực nâng trước đầu.",
+      "Tiếp xúc đầu chỉ nhẹ; mắt và mặt mềm, cổ không đau.",
+      "Thoát thế theo thứ tự: nhấn khuỷu, nâng đầu, thu cằm, hạ thân."
     ],
-    "risk": "Ngửa đầu trước khi nâng ngực, dồn lực lên đỉnh đầu hoặc nhún vai có thể gây ép cổ. Ưỡn quá mức ở thắt lưng có thể gây khó chịu vùng lưng dưới.",
-    "contra": "Không thực hiện bản ngửa cổ khi đang đau hoặc chấn thương cổ, có triệu chứng thần kinh như tê hoặc đau lan khi ngửa đầu. Người mới phẫu thuật vùng cổ, ngực, bụng, đang chóng mặt hoặc có bệnh lý cột sống cần được đánh giá trước. Thai kỳ cần lựa chọn tư thế và thời gian nằm phù hợp.",
-    "modify": "Giữ cổ gần trung lập, không đặt đỉnh đầu xuống; chỉ nâng ngực thấp bằng cẳng tay. Hoặc nằm mở ngực trên gối kê dọc lưng ngực, có gối đỡ đầu để cổ thoải mái, giáo viên kiểm tra tư thế trước khi giữ.",
-    "prepare": "Nằm ngửa, chân duỗi và khép vừa phải, hoặc co gối nếu lưng dưới khó chịu. Đưa hai tay dưới mông hoặc sát hai bên thân, lòng bàn tay xuống thảm. Thu khuỷu gần thân trong mức thoải mái.",
-    "enter": "Hít vào, nhấn khuỷu và cẳng tay xuống thảm, nâng ngực lên trước. Kéo dài cổ; giữ đầu gần trung lập ở biến thể thấp. Chỉ khi giáo viên đã kiểm tra cổ và vai, mới ngả đầu nhẹ để đỉnh đầu tiếp xúc rất nhẹ, lực nâng vẫn nằm ở tay và thân, không nằm trên đầu.",
-    "hold": "Duy trì ngực nâng, vai xa tai, gương mặt mềm. Thở êm 3–5 nhịp hoặc ngắn hơn theo khả năng, cảm nhận lồng ngực mở ra. Không cố vươn cằm cao và không chịu đau cổ để giữ lâu.",
-    "exit": "Nhấn khuỷu xuống thảm, nâng đầu rời điểm tiếp xúc nếu đang đặt đầu xuống; thu cằm nhẹ để cổ nối dài, rồi hạ ngực và đầu chậm rãi. Rút tay ra khi thân đã nằm vững.",
-    "round2": "Nhấn khuỷu → nâng ngực trước → cổ thoải mái → thở êm → nâng đầu, thu cằm nhẹ, hạ ngực. Lặp 2–3 lượt, chọn bản đầu được đỡ hoặc cổ trung lập khi cần.",
-    "observe": "Nếu đầu chịu lực, vai nhún hoặc lưng dưới bị ép, cho hạ xuống và giảm độ nâng. Không cầm đầu học viên đẩy ngửa ra sau để tạo hình tư thế.",
-    "counter": "Nằm ngửa với cổ trung lập vài hơi thở, co gối và thư giãn lưng nếu cần. Có thể thu cằm rất nhẹ khi không đau; không kéo đầu mạnh về ngực. Trở về Savasana hoặc tư thế nghỉ thoải mái."
+    "note": "Con cá có hình ở phụ lục trang 150; kỹ thuật ưu tiên đối chiếu bài online Tuần 8 của giáo viên Nguyễn Đức Thạch. Giữ cổ trung lập hoặc kê đầu là biến thể khi cần. Không kéo đầu mạnh về ngực khi trả thế, và không coi ngửa cổ là cách bắt buộc để bù cho Đứng trên vai.",
+    "teacherDetail": {
+      "sanskrit": "Matsyasana · Fish Pose",
+      "demo": "Làm mẫu từ nằm ngửa, đặt tay dưới thân, nhấn khuỷu để nâng ngực, rồi hạ xuống. Cho học viên thấy bản cổ gần trung lập và bản đỉnh đầu chỉ tiếp xúc nhẹ với thảm khi cổ đủ thoải mái.",
+      "risk": "Ngửa đầu trước khi nâng ngực, dồn lực lên đỉnh đầu hoặc nhún vai có thể gây ép cổ. Ưỡn quá mức ở thắt lưng có thể gây khó chịu vùng lưng dưới.",
+      "contra": "Không thực hiện bản ngửa cổ khi đang đau hoặc chấn thương cổ, có triệu chứng thần kinh như tê hoặc đau lan khi ngửa đầu. Người mới phẫu thuật vùng cổ, ngực, bụng, đang chóng mặt hoặc có bệnh lý cột sống cần được đánh giá trước. Thai kỳ cần lựa chọn tư thế và thời gian nằm phù hợp.",
+      "modify": "Giữ cổ gần trung lập, không đặt đỉnh đầu xuống; chỉ nâng ngực thấp bằng cẳng tay. Hoặc nằm mở ngực trên gối kê dọc lưng ngực, có gối đỡ đầu để cổ thoải mái, giáo viên kiểm tra tư thế trước khi giữ."
+    }
   }
 ]
