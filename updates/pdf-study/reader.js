@@ -67,6 +67,9 @@ if (l.article) {
     const path = image.getAttribute('src');
     if (path.startsWith('/pdf-study/')) image.src = sourceUrl(path.slice('/pdf-study/'.length));
   }
+  for (const link of $('pages').querySelectorAll('a[href^="/pdf-study/"]')) {
+    link.href = sourceUrl(link.getAttribute('href').slice('/pdf-study/'.length));
+  }
   $('sections').replaceChildren();
   for (const heading of $('pages').querySelectorAll('h2,h3,h4')) {
     const link = element('a', heading.textContent);
